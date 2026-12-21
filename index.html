@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Catálogo Mr. Humo</title>
-<meta name="claude:search" content="Catálogo de vapes y pouches de Mr. Humo con sección WAXXINI y dos bodegas: Humo Club, desde 1 pieza, y Humo Premium, para mayoristas desde 10 piezas, con envíos asegurados a toda la República. El cliente ve modelos y sabores, arma su pedido por sabor y lo envía por WhatsApp para recibir cotización. Estilo street con azul eléctrico, verde neón y tipografía condensada gruesa.">
+<meta name="claude:search" content="Catálogo de vapes y pouches de Mr. Humo con sección WAXXINI y dos bodegas: Humo Club, desde 1 pieza, y Humo Premium, para mayoristas desde 10 piezas, con envíos a toda la República con o sin seguro. El cliente ve modelos y sabores, arma su pedido por sabor y lo envía por WhatsApp para recibir cotización. Estilo street con azul eléctrico, verde neón y tipografía condensada gruesa.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
@@ -46,9 +46,13 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(-
 .hero p{font-size:17px;max-width:30em;margin:12px 0 0;font-weight:600}
 .stack{position:relative;height:clamp(220px,42vw,400px)}
 .stack img{position:absolute;bottom:0;height:88%;filter:drop-shadow(0 14px 18px rgba(0,0,0,.45))}
-.stack img:nth-child(1){left:2%;height:72%;transform:rotate(-10deg)}
-.stack img:nth-child(2){left:30%;z-index:2}
-.stack img:nth-child(3){right:0;height:70%;transform:rotate(9deg)}
+.stack img:nth-child(1){left:0;height:62%;transform:rotate(-12deg)}
+.stack img:nth-child(2){left:12%;height:70%;transform:rotate(-5deg);z-index:2}
+.stack img:nth-child(3){left:30%;height:90%;z-index:3}
+.stack img:nth-child(4){left:56%;height:68%;transform:rotate(5deg);z-index:2}
+.stack img:nth-child(5){right:-2%;height:58%;transform:rotate(12deg)}
+.stack img:nth-child(6){left:21%;height:44%;transform:rotate(-8deg);z-index:5;border-radius:10px}
+.stack img:nth-child(7){left:62%;height:40%;transform:rotate(8deg);z-index:5;border-radius:10px}
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .pills span{background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.4);border-radius:99px;padding:5px 12px;font-size:13px;font-weight:600}
 @media(max-width:640px){.hero .w{grid-template-columns:1fr}.stack{height:230px}}
@@ -56,8 +60,8 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(-
 <section class="hero"><div class="w">
   <div>
     <h1>Envíos a <span>todo México</span></h1>
-    <p>Elige tu bodega, arma tu pedido por sabor y mándalo por WhatsApp. Te cotizamos al momento, según el volumen.</p>
-    <div class="pills"><span>Más de 30 marcas</span><span>Envíos asegurados con Castores</span><span>+1,000 clientes</span><span>2 años de respaldo</span></div>
+    <p>Elige tu bodega, arma tu pedido por sabor y descarga tu cotización en PDF. Te respondemos por WhatsApp con precios, según el volumen.</p>
+    <div class="pills"><span>Más de 30 marcas</span><span>Envíos con o sin seguro</span><span>+1,000 clientes</span><span>2 años de respaldo</span></div>
   </div>
   <div class="stack" id="heroStack"></div>
 </div></section>
@@ -109,11 +113,11 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(-
 </style>
 <div class="ship">
   <h3>Envíos a <span>toda la República</span></h3>
-  <p>Mandamos con las principales paqueterías. Todos los envíos van asegurados con Castores.</p>
+  <p>Elige cómo quieres recibir tu pedido: con seguro o sin seguro. El costo depende de tu código postal.</p>
   <div class="carriers"><span>DHL</span><span>FedEx</span><span>Estafeta</span><span>Paquete Express</span><span>y más</span></div>
   <div class="rates">
-    <div class="c"><b>Humo Club</b><dl><dt>Envío</dt><dd>$480</dd><dt>Seguro Castores</dt><dd>$800</dd></dl></div>
-    <div class="p"><b>Humo Premium</b><dl><dt>Envío</dt><dd>$480</dd><dt>Seguro Castores</dt><dd>$5 por pieza</dd></dl></div>
+    <div class="c"><b>Con seguro</b><dl><dt>Paquetería</dt><dd>Castores</dd></dl></div>
+    <div class="p"><b>Sin seguro</b><dl><dt>Paquetería</dt><dd>DHL · Estafeta · Paquete Express</dd></dl></div>
   </div>
 </div>
 </div></section>
@@ -180,12 +184,12 @@ footer a{color:var(--gold);font-weight:800}
   <div class="steps">
     <div><b>1</b>Elige Humo Club (desde 1 pz) o Humo Premium (mayoristas, mínimo 10 pz).</div>
     <div><b>2</b>Abre un modelo y suma las piezas de cada sabor que quieras.</div>
-    <div><b>3</b>Envía tu pedido por WhatsApp. Te cotizamos según el volumen y confirmamos existencias.</div>
+    <div><b>3</b>Genera tu cotización en PDF y envíala por WhatsApp. Te cotizamos según el volumen y confirmamos existencias.</div>
     <div><b>4</b>Pagas y tu pedido sale de su bodega con guía y seguro Castores.</div>
   </div>
 </div></section>
 <section class="about"><div class="w">
-  <div><h2>¿Quiénes somos?</h2><p>Marca dedicada a la venta de vapes a nivel nacional. Precios competitivos, envíos a toda la República asegurados con Castores y atención directa por WhatsApp.</p></div>
+  <div><h2>¿Quiénes somos?</h2><p>Marca dedicada a la venta de vapes a nivel nacional. Precios competitivos, envíos a toda la República con o sin seguro y atención directa por WhatsApp.</p></div>
   <div class="facts"><div><b>+30</b>marcas</div><div><b>+1,000</b>clientes que nos respaldan</div><div><b>2 años</b>de respaldo</div><div><b>Toda</b>la República</div></div>
 </div></section>
 <footer><div class="w">
@@ -227,6 +231,14 @@ footer a{color:var(--gold);font-weight:800}
 .fld{display:block;margin:12px 16px 0;font-weight:800;font-size:14px}
 .fld input{display:block;width:100%;height:48px;margin-top:4px;border:2px solid #d5d8ee;border-radius:12px;padding:0 12px;font-size:16px;font-family:inherit}
 .warn{margin:10px 16px 0;color:var(--pink);font-weight:800;font-size:14px}
+.shp{margin:14px 16px 0;padding:12px;border:2px solid var(--blue);border-radius:14px;background:var(--soft)}
+.shp>b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:20px;color:var(--blue);display:block;margin-bottom:8px;text-transform:uppercase}
+.so{display:flex;gap:10px;align-items:flex-start;background:#fff;border:2px solid #d5d8ee;border-radius:12px;padding:10px 12px;margin-top:8px;cursor:pointer;font-weight:600;font-size:14px}
+.so input{margin-top:3px;width:20px;height:20px;accent-color:var(--blue);flex:none}
+.so b{display:block;font-weight:800;font-size:15px}
+.so:has(input:checked){border-color:var(--blue);background:#fff;box-shadow:0 0 0 3px var(--green)}
+.shp .note{margin:10px 0 0}
+.req{color:var(--pink)}
 .tot{margin:12px 16px 0;font-family:Anton,Impact,sans-serif;font-size:24px;color:var(--blue)}
 .lock2{padding:28px 18px;border-radius:20px;background:var(--ink);color:#fff;margin:18px 0 36px;text-align:center}
 .lock2 h3{font-size:clamp(34px,7vw,52px);color:var(--gold);text-transform:uppercase}
@@ -309,6 +321,96 @@ const P=[
 ];
 const FIL=[['all','Todos'],[N,'Nuevos'],[L,'De línea'],[R,'Remate'],['WAXXINI','WAXXINI'],['Pouches','Pouches']];
 
+var HW={' ':278,'!':278,'"':355,'#':556,'$':556,'%':889,'&':667,"'":191,'(':333,')':333,'*':389,'+':584,',':278,'-':333,'.':278,'/':278,':':278,';':278,'<':584,'=':584,'>':584,'?':556,'@':1015,'A':667,'B':667,'C':722,'D':722,'E':667,'F':611,'G':778,'H':722,'I':278,'J':500,'K':667,'L':556,'M':833,'N':722,'O':778,'P':667,'Q':778,'R':722,'S':667,'T':611,'U':722,'V':667,'W':944,'X':667,'Y':667,'Z':611,'[':278,'\\':278,']':278,'^':469,'_':556,'`':333,'a':556,'b':556,'c':500,'d':556,'e':556,'f':278,'g':556,'h':556,'i':222,'j':222,'k':500,'l':222,'m':833,'n':556,'o':556,'p':556,'q':556,'r':333,'s':500,'t':278,'u':556,'v':500,'w':722,'x':500,'y':500,'z':500,'{':334,'|':260,'}':334,'~':584};
+var BW={' ':278,'!':333,'"':474,'#':556,'$':556,'%':889,'&':722,"'":238,'(':333,')':333,'*':389,'+':584,',':278,'-':333,'.':278,'/':278,':':333,';':333,'<':584,'=':584,'>':584,'?':611,'@':975,'A':722,'B':722,'C':722,'D':722,'E':667,'F':611,'G':778,'H':722,'I':278,'J':556,'K':722,'L':611,'M':833,'N':722,'O':778,'P':667,'Q':778,'R':722,'S':667,'T':611,'U':722,'V':667,'W':944,'X':667,'Y':667,'Z':611,'[':333,'\\':278,']':333,'^':584,'_':556,'`':333,'a':556,'b':611,'c':556,'d':611,'e':556,'f':333,'g':611,'h':611,'i':278,'j':278,'k':556,'l':278,'m':889,'n':611,'o':611,'p':611,'q':611,'r':389,'s':556,'t':333,'u':611,'v':556,'w':778,'x':556,'y':556,'z':500,'{':389,'|':280,'}':389,'~':584};
+for(var dg=0;dg<10;dg++){HW[String(dg)]=556;BW[String(dg)]=556}
+var WIN={0x2013:0x96,0x2014:0x97,0x2018:0x91,0x2019:0x92,0x201C:0x93,0x201D:0x94,0x2022:0x95,0x20AC:0x80,0x2026:0x85};
+function winStr(s){var o='';s=String(s==null?'':s);for(var i=0;i<s.length;i++){var c=s.charCodeAt(i);if(WIN[c])c=WIN[c];else if(c>255)c=63;if(c<32)c=32;o+=String.fromCharCode(c)}return o}
+function txW(s,size,bold){var T=bold?BW:HW,w=0;s=String(s);for(var i=0;i<s.length;i++){var ch=s.charAt(i),b=T[ch];if(b===undefined){var n=ch.normalize('NFD').charAt(0);b=T[n]!==undefined?T[n]:556}w+=b}return w*size/1000}
+function wrapTx(s,size,bold,maxW){var out=[];String(s).split(/\r?\n/).forEach(function(par){var words=par.split(/\s+/).filter(Boolean),line='';if(!words.length){out.push('');return}
+  words.forEach(function(w){var t=line?line+' '+w:w;if(txW(t,size,bold)<=maxW||!line)line=t;else{out.push(line);line=w}});out.push(line)});return out}
+function PDF(){this.W=595.28;this.H=841.89;this.pages=[];this.c=null}
+PDF.prototype.newPage=function(){this.c=[];this.pages.push(this.c)};
+PDF.prototype.col=function(c){return c.map(function(v){return (Math.round(v*1000)/1000)}).join(' ')};
+PDF.prototype.rect=function(x,y,w,h,fill,stroke,lw){var Y=this.H-y-h,s='q ';if(fill)s+=this.col(fill)+' rg ';if(stroke)s+=this.col(stroke)+' RG '+(lw||1)+' w ';
+  s+=x.toFixed(2)+' '+Y.toFixed(2)+' '+w.toFixed(2)+' '+h.toFixed(2)+' re '+(fill&&stroke?'B':fill?'f':'S')+' Q';this.c.push(s)};
+PDF.prototype.text=function(s,x,y,size,bold,color,align,maxW){s=String(s==null?'':s);var w=txW(s,size,bold);
+  if(maxW&&w>maxW){while(s.length>1&&txW(s+'…',size,bold)>maxW)s=s.slice(0,-1);s+='…';w=txW(s,size,bold)}
+  var X=align==='right'?x-w:align==='center'?x-w/2:x;
+  this.c.push('BT /'+(bold?'F2':'F1')+' '+size+' Tf '+this.col(color||[0,0,0])+' rg '+X.toFixed(2)+' '+(this.H-y).toFixed(2)+' Td ('+winStr(s).replace(/([\\()])/g,'\\$1')+') Tj ET')};
+PDF.prototype.build=function(){var objs=[],self=this,n=this.pages.length;
+  objs[1]='<< /Type /Catalog /Pages 2 0 R >>';
+  var kids=[];for(var i=0;i<n;i++)kids.push((5+i*2)+' 0 R');
+  objs[2]='<< /Type /Pages /Kids ['+kids.join(' ')+'] /Count '+n+' >>';
+  objs[3]='<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>';
+  objs[4]='<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>';
+  this.pages.forEach(function(p,i){var cs=winStr(p.join('\n'));
+    objs[5+i*2]='<< /Type /Page /Parent 2 0 R /MediaBox [0 0 '+self.W+' '+self.H+'] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents '+(6+i*2)+' 0 R >>';
+    objs[6+i*2]='<< /Length '+cs.length+' >>\nstream\n'+cs+'\nendstream'});
+  var out='%PDF-1.4\n',off=[];for(var k=1;k<objs.length;k++){off[k]=out.length;out+=k+' 0 obj\n'+objs[k]+'\nendobj\n'}
+  var xr=out.length;out+='xref\n0 '+objs.length+'\n0000000000 65535 f \n';
+  for(k=1;k<objs.length;k++)out+=('0000000000'+off[k]).slice(-10)+' 00000 n \n';
+  out+='trailer\n<< /Size '+objs.length+' /Root 1 0 R >>\nstartxref\n'+xr+'\n%%EOF';
+  var u=new Uint8Array(out.length);for(k=0;k<out.length;k++)u[k]=out.charCodeAt(k)&255;return u};
+var C_AZUL=[0,0.176,1],C_AMAR=[1,0.839,0],C_ROSA=[1,0.212,0.478],C_TINTA=[0.176,0.176,0.369],C_CREMA=[0.949,0.937,0.902],C_BLANCO=[1,1,1],C_GRIS=[0.4,0.4,0.45];
+function solicitudPDF(o){
+  var d=new PDF(),M=36,W=d.W,H=d.H;
+  function cab(){d.newPage();
+    d.rect(0,0,W,104,C_AZUL);d.rect(0,104,W,6,C_ROSA);
+    d.rect(M+5,27,206,48,C_ROSA);d.rect(M,22,206,48,C_AMAR,C_TINTA,2.5);
+    d.text('MR. HUMO',M+103,50,22,true,C_TINTA,'center');d.text('C L U B',M+103,64,10,true,C_TINTA,'center');
+    d.text('SOLICITUD DE COTIZACIÓN',W-M,40,15,true,C_BLANCO,'right');d.text(o.ref,W-M,64,20,true,C_AMAR,'right');
+    var f=o.fecha,p=function(n){return ('0'+n).slice(-2)};
+    d.text(p(f.getDate())+'/'+p(f.getMonth()+1)+'/'+f.getFullYear()+'  ·  '+p(f.getHours())+':'+p(f.getMinutes())+' h',W-M,86,10,false,C_BLANCO,'right')}
+  cab();var y=134;
+  d.rect(M,y,W-2*M,86,C_CREMA,C_TINTA,1.2);
+  d.text('CLIENTE',M+12,y+16,8,true,C_AZUL);d.text(o.nombre,M+12,y+33,13,true,C_TINTA,'left',250);
+  d.text('TELÉFONO',M+12,y+52,8,true,C_AZUL);d.text(o.tel,M+12,y+66,10.5,false,C_TINTA);
+  d.text('CÓDIGO POSTAL',M+130,y+52,8,true,C_AZUL);d.text(o.cp,M+130,y+66,10.5,false,C_TINTA);
+  var cx=M+300;
+  d.text('BODEGA',cx,y+16,8,true,C_AZUL);d.text(o.bodega,cx,y+31,10.5,true,C_TINTA,'left',W-M-cx-8);
+  d.text('TIPO DE ENVÍO',cx,y+48,8,true,C_AZUL);
+  wrapTx(o.envio,9.5,false,W-M-cx-10).forEach(function(l,i){d.text(l,cx,y+61+i*11,9.5,i===0,C_TINTA)});
+  y+=106;
+  var cM=M+10,cP=W-M-10;
+  function th(){d.rect(M,y,W-2*M,24,C_AZUL);d.text('MODELO Y SABORES',cM,y+16,9,true,C_BLANCO);d.text('PIEZAS',cP,y+16,9,true,C_BLANCO,'right');y+=24}
+  th();var alt=false,tp=0;
+  o.items.forEach(function(it){
+    tp+=it.piezas;
+    var det=it.sabores.length?wrapTx(it.sabores.map(function(s){return s[1]+' × '+s[0]}).join(',  '),8.5,false,W-2*M-90):[],h=28+det.length*11;
+    if(y+h>H-60){d.text('continúa en la siguiente página…',W-M,y+14,8,false,C_GRIS,'right');cab();y=134;th()}
+    d.rect(M,y,W-2*M,h,alt?C_BLANCO:C_CREMA);alt=!alt;
+    d.text(it.modelo,cM,y+18,11,true,C_TINTA,'left',W-2*M-90);d.text(String(it.piezas),cP,y+18,11,true,C_TINTA,'right');
+    det.forEach(function(l,i){d.text(l,cM,y+31+i*11,8.5,false,C_GRIS)});
+    y+=h});
+  d.rect(M,y,W-2*M,1.5,C_TINTA);y+=16;
+  if(y+150>H-40){cab();y=134}
+  var tx=W-M-210,tw=210;
+  d.rect(tx+4,y+4,tw,36,C_ROSA);d.rect(tx,y,tw,36,C_AZUL,C_TINTA,2);
+  d.text('TOTAL DE PIEZAS',tx+14,y+23,10.5,true,C_BLANCO);d.text(String(tp),tx+tw-12,y+24,17,true,C_AMAR,'right');y+=62;
+  var info=wrapTx('Envía este PDF a nuestro WhatsApp '+o.wa+'. Te respondemos con la cotización de tus productos y del envío, y confirmamos existencias. Los precios dependen del volumen y de las cantidades, y el costo del envío depende de tu código postal.',10,false,W-2*M-28),bh=44+info.length*13;
+  if(y+bh>H-60){cab();y=134}
+  d.rect(M,y,W-2*M,bh,C_BLANCO,C_AZUL,2);d.rect(M,y,W-2*M,22,C_AZUL);
+  d.text('¿QUÉ SIGUE?',M+12,y+15,9.5,true,C_BLANCO);
+  info.forEach(function(l,i){d.text(l,M+14,y+40+i*13,10,false,C_TINTA)});
+  y+=bh+14;
+  ['Este documento es una solicitud de cotización: no incluye precios y no es una compra.','Precios sujetos a disponibilidad y volumen.','Envíos de lunes a jueves; los pedidos confirmados antes de las 10:00 a.m. salen el mismo día.'].forEach(function(n){if(y>H-48)return;d.text('•  '+n,M,y,8.5,false,C_GRIS,'left',W-2*M);y+=12});
+  d.pages.forEach(function(pg,i){d.c=pg;d.rect(0,H-34,W,34,C_AZUL);d.rect(0,H-38,W,4,C_AMAR);
+    d.text('Gracias por ser parte de la FAMILY  ·  Mr. Humo Club',M,H-14,9.5,true,C_BLANCO);
+    d.text(o.ref+'  ·  Página '+(i+1)+' de '+d.pages.length,W-M,H-14,9,false,C_BLANCO,'right')});
+  return d.build()}
+function pdfOrden(){
+  const by={};for(const [k,v] of Object.entries(st.cart.items)){const [id,f]=k.split('|');(by[id]=by[id]||[]).push([f,v])}
+  const f=new Date(),p=n=>('0'+n).slice(-2),v=shipNow(),nm=($('cName').value||'').trim();
+  const items=Object.entries(by).map(([id,fs])=>{const q=P.find(x=>x.id===id);return {modelo:q.n+' '+q.h,piezas:fs.reduce((a,b)=>a+b[1],0),sabores:q.nf?[]:fs}});
+  return {ref:'SOL-'+p(f.getDate())+p(f.getMonth()+1)+p(f.getHours())+p(f.getMinutes()),fecha:f,nombre:nm,tel:v.tel.replace(/(\d{2})(\d{4})(\d{4})/,'$1 $2 $3'),cp:v.cp,
+    bodega:SN[st.cart.s],envio:v.ship==='seguro'?'Con seguro: paquetería Castores':'Sin seguro: DHL, Estafeta o Paquete Express',wa:'+52 56 3679 1157',items};
+}
+let lastPdf=null;
+function hacerPDF(){const o=pdfOrden();lastPdf={blob:new Blob([solicitudPDF(o)],{type:'application/pdf'}),name:'MrHumo_'+o.ref+'.pdf',ref:o.ref}}
+function bajarPDF(){const a=document.createElement('a');a.href=URL.createObjectURL(lastPdf.blob);a.download=lastPdf.name;document.body.appendChild(a);a.click();const u=a.href;setTimeout(()=>{URL.revokeObjectURL(u);a.remove()},4000)}
+function puedeCompartir(){try{return !!(navigator.canShare&&navigator.canShare({files:[new File(['x'],'a.pdf',{type:'application/pdf'})]}))}catch(e){return false}}
+
 const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let st={store:'club',fil:'all',q:'',cart:{s:null,items:{}}};
@@ -321,7 +423,7 @@ hot?.snapshot(()=>({cart:st.cart}));
 const key=(p,f)=>p+'|'+f;
 const pcs=()=>Object.values(st.cart.items).reduce((a,b)=>a+b,0);
 
-function hero(){$('heroStack').innerHTML=['fastakit','jupiter','nexa'].map(k=>`<img src="${IMG[k]}" alt="">`).join('')}
+function hero(){$('heroStack').innerHTML=['vojo','p_slim','p_elite','geekpod','p_ippro','wx_cookies','wx_stoner'].map(k=>`<img src="${IMG[k]}" alt="">`).join('')}
 function chips(){$('chips').innerHTML=FIL.map(([k,l])=>`<button data-f="${esc(k)}" aria-pressed="${st.fil===k}">${l}</button>`).join('')}
 function grid(){
   const prive=st.store==='prive';
@@ -362,32 +464,55 @@ function tryAdd(){
   }
   commit(p);
 }
+function shipLoad(){let o={};try{o=JSON.parse(localStorage.getItem('mrhumo_ship')||'{}')}catch(e){}return {ship:o.ship||'',tel:o.tel||'',cp:o.cp||''}}
+function shipSave(o){try{localStorage.setItem('mrhumo_ship',JSON.stringify(o))}catch(e){}}
+function shipNow(){const r=document.querySelector('input[name=ship]:checked');return {ship:r?r.value:'',tel:($('cTel')?.value||'').replace(/[^\d]/g,'').slice(-10),cp:($('cCP')?.value||'').replace(/\D/g,'').slice(0,5)}}
+function chk(){
+  if(!$('send'))return;
+  const n=pcs(),mn=MIN[st.cart.s]||1,v=shipNow(),nm=($('cName').value||'').trim(),miss=[];
+  if(nm.length<2)miss.push('tu nombre');
+  if(v.tel.length!==10)miss.push('tu teléfono de 10 dígitos');
+  if(v.cp.length!==5)miss.push('tu código postal de 5 dígitos');
+  if(!v.ship)miss.push('el tipo de envío');
+  $('vmsg').textContent=miss.length?'Falta: '+miss.join(', ')+'.':'';
+  $('send').disabled=!!miss.length||n<mn;
+  shipSave(v);
+}
 function openC(){
   const n=pcs(),s=st.cart.s,mn=MIN[s]||1;
   const by={};for(const [k,v] of Object.entries(st.cart.items)){const [id,f]=k.split('|');(by[id]=by[id]||[]).push([f,v])}
   const nm=(()=>{try{return localStorage.getItem('mrhumo_name')||''}catch(e){return ''}})();
+  const sh=shipLoad();
   $('cSheet').innerHTML=`<div class="sh"><div><span class="tag">Tu pedido</span><h3>Mi pedido</h3></div><button class="x" data-close aria-label="Cerrar">×</button></div>
   ${n?`<div class="cb ${s}">Bodega: ${SN[s]} · mínimo ${mn} pz</div>
   <div style="padding:0 16px">${Object.entries(by).map(([id,fs])=>{const p=P.find(x=>x.id===id);return `<div class="ci"><div><b>${esc(p.n)} ${esc(p.h)}</b>${fs.map(([f,v])=>p.nf?`${v} pz`:`${v} × ${esc(f)}`).join('<br>')}</div><button class="rm" data-edit="${id}">Editar</button></div>`}).join('')}</div>
   <div class="tot">Total: ${n} pz</div>
-  <div class="ci" style="margin:0 16px"><div><b>Envío + seguro Castores</b>Envío ${mx(ENV)} · Seguro ${mx(SEG(n)[s])}${s==='prive'?' ($5 × '+n+' pz)':''}</div><b>${mx(ENV+SEG(n)[s])}</b></div>
+  <div class="shp"><b>Elige tu envío</b>
+    <label class="so"><input type="radio" name="ship" value="seguro"${sh.ship==='seguro'?' checked':''}><span><b>Envío con seguro</b>Paquetería Castores</span></label>
+    <label class="so"><input type="radio" name="ship" value="sin"${sh.ship==='sin'?' checked':''}><span><b>Envío sin seguro</b>DHL, Estafeta o Paquete Express</span></label>
+    <p class="note">El costo del envío depende de tu código postal, por eso lo necesitamos para cotizarte. Puedes cambiar de opción cuando quieras.</p></div>
   ${n<mn?`<p class="warn">Te faltan ${mn-n} pz para el mínimo de ${SN[s]}.</p>`:''}
-  <label class="fld">Tu nombre<input id="cName" value="${esc(nm)}" autocomplete="name"></label>
-  <label class="fld">Ciudad de envío<input id="cCity" autocomplete="address-level2"></label>
-  <p class="note">El precio de los productos te lo cotizamos por WhatsApp según el volumen y confirmamos existencias.</p>
-  <div class="sf"><button class="ghost" id="clr">Vaciar</button><button class="big g" id="send" ${n<mn?'disabled':''}>Enviar por WhatsApp</button></div>`
+  <label class="fld">Tu nombre <span class="req">*</span><input id="cName" value="${esc(nm)}" autocomplete="name"></label>
+  <label class="fld">Tu teléfono (10 dígitos) <span class="req">*</span><input id="cTel" value="${esc(sh.tel)}" inputmode="tel" maxlength="14" autocomplete="tel"></label>
+  <label class="fld">Código postal de envío <span class="req">*</span><input id="cCP" value="${esc(sh.cp)}" inputmode="numeric" maxlength="5" autocomplete="postal-code"></label>
+  <p class="note">Los precios dependen del volumen y de las cantidades. Te cotizamos por WhatsApp los productos y el envío, y confirmamos existencias.</p>
+  <p class="warn" id="vmsg"></p>
+  <div class="sf"><button class="ghost" id="clr">Vaciar</button><button class="big g" id="send" disabled>Generar mi cotización (PDF)</button></div>
+  <div id="pdfOk" hidden style="margin:0 16px 18px"><p class="note" style="margin:10px 0">Tu cotización en PDF está lista. Envíala a nuestro WhatsApp para recibir tus precios y el costo de envío.</p>
+  <button class="big" id="shareB" hidden style="width:100%;margin-top:8px">Compartir PDF</button>
+  <button class="ghost" id="dlB" style="width:100%;margin-top:8px">Descargar PDF otra vez</button>
+  <button class="big g" id="waOpen" style="width:100%;margin-top:8px">Abrir WhatsApp</button></div>`
   :`<p class="note" style="padding:10px 0 20px">Tu pedido está vacío. Abre un modelo y suma piezas por sabor.</p>`}`;
-  show('cOv');
+  show('cOv');chk();
 }
 function waText(){
   const s=st.cart.s,by={};
   for(const [k,v] of Object.entries(st.cart.items)){const [id,f]=k.split('|');(by[id]=by[id]||[]).push([f,v])}
   let t=`*PEDIDO ${SN[s].toUpperCase()}*\n`;
   for(const [id,fs] of Object.entries(by)){const p=P.find(x=>x.id===id);t+=`\n*${p.n} ${p.h}*\n`+fs.map(([f,v])=>p.nf?`• ${v} pz`:`• ${v} × ${f}`).join('\n')+'\n'}
-  const n=pcs();t+=`\n*Total: ${n} pz*\nEnvío: ${mx(ENV)} · Seguro Castores: ${mx(SEG(n)[s])} = ${mx(ENV+SEG(n)[s])}`;
-  const nm=$('cName')?.value.trim(),c=$('cCity')?.value.trim();
-  if(nm)t+=`\nNombre: ${nm}`;if(c)t+=`\nEnvío a: ${c}`;
-  return t+'\n\n¿Me compartes cotización y disponibilidad?';
+  const n=pcs(),v=shipNow(),nm=$('cName')?.value.trim();
+  t+=`\n*Total: ${n} pz*\n\n*Envío:* ${v.ship==='seguro'?'Con seguro (Castores)':'Sin seguro (DHL, Estafeta o Paquete Express)'}\n*Código postal:* ${v.cp}\n*Nombre:* ${nm}\n*Teléfono:* ${v.tel}`;
+  return t+'\n\n¿Me compartes cotización de productos y envío, y disponibilidad?';
 }
 let last=null;
 function show(id){last=document.activeElement;$(id).hidden=false;document.body.style.overflow='hidden';setTimeout(()=>$(id).querySelector('button')?.focus(),30)}
@@ -405,9 +530,14 @@ document.addEventListener('click',e=>{
   if(t.closest('#openCart')||t.closest('#fab')){openC();return}
   const ed=t.closest('[data-edit]');if(ed){hide('cOv');openP(ed.dataset.edit);return}
   if(t.id==='clr'){st.cart={s:null,items:{}};save();fab();hide('cOv');return}
-  if(t.id==='send'){try{localStorage.setItem('mrhumo_name',$('cName').value.trim())}catch(e){}window.open(`https://wa.me/${WA}?text=${encodeURIComponent(waText())}`,'_blank','noopener');return}
+  if(t.id==='send'){try{localStorage.setItem('mrhumo_name',$('cName').value.trim())}catch(e){}hacerPDF();bajarPDF();$('pdfOk').hidden=false;$('shareB').hidden=!puedeCompartir();$('pdfOk').scrollIntoView({block:'nearest'});return}
+  if(t.id==='dlB'){bajarPDF();return}
+  if(t.id==='shareB'){navigator.share({files:[new File([lastPdf.blob],lastPdf.name,{type:'application/pdf'})],title:'Solicitud de cotización Mr. Humo'}).catch(()=>{});return}
+  if(t.id==='waOpen'){window.open(`https://wa.me/${WA}?text=${encodeURIComponent('Hola, te envío mi solicitud de cotización en PDF ('+(lastPdf?lastPdf.ref:'')+'). Adjunto el archivo.')}`,'_blank','noopener');return}
 });
+document.addEventListener('change',e=>{if(e.target.name==='ship')chk()});
 document.addEventListener('input',e=>{
+  if(['cName','cTel','cCP'].includes(e.target.id)){if(e.target.id==='cCP')e.target.value=e.target.value.replace(/\D/g,'').slice(0,5);chk();return}
   if(e.target.id==='q'){st.q=e.target.value;grid();return}
   const i=e.target.dataset?.i;if(i!==undefined&&e.target.tagName==='INPUT'){const p=P.find(x=>x.id===$('pSheet').dataset.p);const v=Math.max(0,parseInt(e.target.value.replace(/\D/g,''))||0);draft[p.f[i]]=v;addLabel(p)}
 });
